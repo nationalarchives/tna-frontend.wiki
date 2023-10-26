@@ -1,5 +1,3 @@
-# Contributing to the frontend
-
 ## Adding a new component
 
 1. Create a new directory in `src/nationalarchives/components`
