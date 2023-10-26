@@ -1,5 +1,3 @@
-# Structure
-
 The layers of the TNA frontend SCSS library is built as:
 
 1. [Variables](#variables)
