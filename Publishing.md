@@ -1,4 +1,4 @@
-# Publishing a new version
+## Publishing a new version
 
 1. Update `version` in `package.json` using [SemVer](https://semver.org/)
 1. Update `CHANGELOG.md`
