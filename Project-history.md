@@ -1,5 +1,3 @@
-# Project history
-
 ## Needs
 
 TNA needed a frontend toolkit that was:
