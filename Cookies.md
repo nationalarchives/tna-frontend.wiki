@@ -1,5 +1,3 @@
-# Cookies handling
-
 The principles of cookie handling are:
 
 - Create cookies on the client side (apart from session cookies)
