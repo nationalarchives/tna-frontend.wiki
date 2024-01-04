@@ -47,15 +47,22 @@ The utilities in `src/nationalarchives/utilities` are some global styles that ar
 This layer is where we define some general purpose elements such as:
 
 - The `tna-template` and `tna-template__body` elements
-- Headings
-- Lists
+- Headings and heading groups
+- Lists (`<ul>`, `<ol>` and `<dl>`)
 - Chips
-- `<p>` elements
-- General media elements like `<img>`, `<svg>`, `<picture>`, `<video>` and `<canvas>`
 - Columns
-- General form elements
+- Forms and form elements
+- Tables
 
-These elements all still adhere to the [BEM methodology](https://getbem.com/).
+These elements all adhere to the [BEM methodology](https://getbem.com/).
+
+There are also some classless elements that are styled at this level:
+
+- `<p>` elements
+- Inline `<strong>` and `<small>` elements
+- `<a>` elements
+- Media elements (`<img>`, `<svg>`, `<picture>`, `<video>` and `<canvas>`)
+- `<hr>` elements
 
 Utilities should not implement any `!important` rules.
 
