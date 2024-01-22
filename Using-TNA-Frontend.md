@@ -37,6 +37,8 @@ From here, you have access to include the SCSS files from the package so you can
 - `node_modules/@nationalarchives/frontend/nationalarchives/components/tabs.css`
 - `node_modules/@nationalarchives/frontend/nationalarchives/components/tabs.css.map`
 
+If you build the SCSS with `sass --load-path=node_modules ...` then you can remove all the "node_modules/" from the paths above, instead simply importing `@nationalarchives/frontend/nationalarchives/all.css`.
+
 ### JavaScript
 
 ```JavaScript
