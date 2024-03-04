@@ -17,7 +17,7 @@ From here, you have access to include the SCSS files from the package so you can
   $fa-font-path: "/MY_CUSTOM_FONT_AWESOME_PATH"
 );
 @use "node_modules/@nationalarchives/frontend/nationalarchives/variables/grid" with (
-  $largest-container-width: 1337px
+  $largest-container-width: 90rem
 );
 @use "node_modules/@nationalarchives/frontend/nationalarchives/variables/typography" with (
   $body-font-size-px: 17
