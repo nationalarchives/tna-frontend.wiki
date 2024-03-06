@@ -1,8 +1,16 @@
+## Accessibility acceptance criteria
+
+For now, we are mirroring the accessibility acceptance criteria from GOV.UK:
+
+https://github.com/alphagov/govuk-frontend/blob/main/docs/contributing/test-components-using-accessibility-acceptance-criteria.md
+
+## Accessibility issues you should not need to fix
+
 Sometimes automated accessibility testers will raise issues with some of the TNA Frontend components. This is a list of the known issues raised:
 
-## Colour contrast ratio thresholds
+### Colour contrast ratio thresholds
 
-### Header
+#### Header
 
 In Storybook, the AXE testing plugin raises the error:
 
@@ -12,7 +20,7 @@ This is in reference to the "Menu" text in the expand/contract button shown on m
 
 Text text itself is visually hidden and so the contrast of the text cannot be verified.
 
-### Hero caption icons
+#### Hero caption icons
 
 In Storybook, the AXE testing plugin raises the error:
 
@@ -22,7 +30,7 @@ This is most likely due to the fact that in the "i" icon, there is the text "Ima
 
 The full text is available for screen readers but visually we only need the "i" icon so the contrast of the rest of the text cannot be verified.
 
-### Pagination ellipses
+#### Pagination ellipses
 
 In Storybook, the AXE testing plugin raises the error:
 
