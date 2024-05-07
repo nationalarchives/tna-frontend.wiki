@@ -68,7 +68,7 @@ The `@nationalarchives/frontend` package is available on [jsdelivr.com](https://
 
 While you can use the CSS and JavaScript from there, the font files which includes the icon font will have to be hosted from your web application.
 
-As a result, **using a hosted solution is not the preferred method for using the `tna-frontend` library**.
+As a result, **if you require icons, using a CDN like jsdelivr.com is not the preferred method** for using the `tna-frontend` library.
 
 Include the CSS in the `<head>` element of your page:
 
