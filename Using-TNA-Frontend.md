@@ -41,7 +41,7 @@ From here, you have access to include the SCSS files from the package so you can
 @use "node_modules/@nationalarchives/frontend/nationalarchives/all";
 ```
 
-...or you can copy the compiled CSS files into your distribution:
+...or you can copy the compiled CSS files into your distribution as part of your build process:
 
 - `node_modules/@nationalarchives/frontend/nationalarchives/all.css`
 - `node_modules/@nationalarchives/frontend/nationalarchives/all.css.map`
