@@ -1,3 +1,15 @@
+There are three main ways to include TNA Frontend in your project:
+
+1. Compiled files
+2. npm
+3. CDN
+
+## Using the compiled files
+
+Each release (as of `v0.1.21-prerelease`) should contain a ZIP of the package.
+
+Find the release you want on the `tna-frontend` [releases page](https://github.com/nationalarchives/tna-frontend/releases) and download the package from the "Assets" dropdown.
+
 ## Using with npm
 
 Install the frontend package from NPM with:
@@ -49,12 +61,6 @@ import "node_modules/@nationalarchives/frontend/nationalarchives/all.mjs";
 
 - `node_modules/@nationalarchives/frontend/nationalarchives/all.js`
 - `node_modules/@nationalarchives/frontend/nationalarchives/all.js.map`
-
-## Using the compiled files
-
-Each release (as of `v0.1.21-prerelease`) should contain a ZIP of the package.
-
-Find the release you want on the `tna-frontend` [releases page](https://github.com/nationalarchives/tna-frontend/releases) and download the package from the "Assets" dropdown.
 
 ## Using with a hosted solution
 
