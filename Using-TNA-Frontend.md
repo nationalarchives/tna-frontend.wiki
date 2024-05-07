@@ -1,7 +1,7 @@
 There are three main ways to include TNA Frontend in your project:
 
-1. Compiled files
-2. npm
+1. [Compiled files](#using-the-compiled-files)
+2. [npm](#using-npm)
 3. CDN
 
 ## Using the compiled files
