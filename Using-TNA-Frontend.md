@@ -11,50 +11,44 @@ npm install @nationalarchives/frontend
 From here, you have access to include the SCSS files from the package so you can compile the package yourself:
 
 ```css
-// OPTIONAL: Override any variables
+/* OPTIONAL: Override any variables */
 @use "node_modules/@nationalarchives/frontend/nationalarchives/variables/assets" with (
   $tna-font-path: "/MY_CUSTOM_FONTS_PATH",
   $fa-font-path: "/MY_CUSTOM_FONT_AWESOME_PATH"
 );
+
 @use "node_modules/@nationalarchives/frontend/nationalarchives/variables/grid" with (
   $largest-container-width: 90rem
 );
+
 @use "node_modules/@nationalarchives/frontend/nationalarchives/variables/typography" with (
   $body-font-size-px: 17
 );
 
-// Include all the styles
+/* Include all the styles */
 @use "node_modules/@nationalarchives/frontend/nationalarchives/all";
-
-// ...or just include a single component
-@use "node_modules/@nationalarchives/frontend/nationalarchives/components/tabs";
 ```
 
-...or you can copy any of the compiled CSS files into your distribution:
+...or you can copy the compiled CSS files into your distribution:
 
 - `node_modules/@nationalarchives/frontend/nationalarchives/all.css`
 - `node_modules/@nationalarchives/frontend/nationalarchives/all.css.map`
-- `node_modules/@nationalarchives/frontend/nationalarchives/components/tabs.css`
-- `node_modules/@nationalarchives/frontend/nationalarchives/components/tabs.css.map`
 
-If you build the SCSS with `sass --load-path=node_modules ...` then you can remove all the "node_modules/" from the paths above, instead simply importing `@nationalarchives/frontend/nationalarchives/all.css`.
+> TIP:
+>
+> If you build the SCSS with `sass --load-path=node_modules ...` then you can remove the `node_modules/` prefix from the paths above, instead simply importing your modules with `@nationalarchives/frontend/nationalarchives/...`.
 
 ### JavaScript
 
 ```JavaScript
 // Import all the JavaScript
 import "node_modules/@nationalarchives/frontend/nationalarchives/all.mjs";
-
-// ...or import just the JavaScript for a single component
-import "node_modules/@nationalarchives/frontend/nationalarchives/components/tabs/tabs.mjs";
 ```
 
 ...or you can copy any of the compiled JavaScript files into your distribution:
 
 - `node_modules/@nationalarchives/frontend/nationalarchives/all.js`
 - `node_modules/@nationalarchives/frontend/nationalarchives/all.js.map`
-- `node_modules/@nationalarchives/frontend/nationalarchives/components/tabs.js`
-- `node_modules/@nationalarchives/frontend/nationalarchives/components/tabs.js.map`
 
 ## Using the compiled files
 
