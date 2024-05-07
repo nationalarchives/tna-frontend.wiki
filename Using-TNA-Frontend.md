@@ -62,7 +62,7 @@ import "node_modules/@nationalarchives/frontend/nationalarchives/all.mjs";
 - `node_modules/@nationalarchives/frontend/nationalarchives/all.js`
 - `node_modules/@nationalarchives/frontend/nationalarchives/all.js.map`
 
-## Using with a hosted solution
+## Using a CDN
 
 The `@nationalarchives/frontend` package is available on [jsdelivr.com](https://www.jsdelivr.com/package/npm/@nationalarchives/frontend).
 
@@ -70,15 +70,11 @@ While you can use the CSS and JavaScript from there, the font files which includ
 
 As a result, **using a hosted solution is not the preferred method for using the `tna-frontend` library**.
 
-### All components and styles
-
 Include the CSS in the `<head>` element of your page:
 
 ```html
 <link href="https://cdn.jsdelivr.net/npm/@nationalarchives/frontend@0.1.18-prerelease/nationalarchives/all.css" rel="stylesheet" integrity="sha384-6Egfw6aX1Jrwuf+APn+BMPswroudkIQ6StU095OPkNCKLEzj7ksWGmYxjend8P7g" crossorigin="anonymous">
 ```
-
-#### JavaScript
 
 Add the JavaScript to the end of your page just before your closing `</body>` tag:
 
