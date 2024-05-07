@@ -2,7 +2,7 @@ There are three main ways to include TNA Frontend in your project:
 
 1. [Compiled files](#using-the-compiled-files)
 2. [npm](#using-npm)
-3. CDN
+3. [CDN](#using-a-cdn)
 
 ## Using the compiled files
 
@@ -10,7 +10,7 @@ Each release (as of `v0.1.21-prerelease`) should contain a ZIP of the package.
 
 Find the release you want on the `tna-frontend` [releases page](https://github.com/nationalarchives/tna-frontend/releases) and download the package from the "Assets" dropdown.
 
-## Using with npm
+## Using npm
 
 Install the frontend package from NPM with:
 
