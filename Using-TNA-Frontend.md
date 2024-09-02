@@ -10,6 +10,12 @@ Each release (as of `v0.1.21-prerelease`) should contain a ZIP of the package.
 
 Find the release you want on the `tna-frontend` [releases page](https://github.com/nationalarchives/tna-frontend/releases) and download the package from the "Assets" dropdown.
 
+Including the `all.js` file in your page will add a `TNAFrontend` object to the `window`. You can initialise all the components with:
+
+```js
+TNAFrontend.initAll()
+```
+
 ## Using npm
 
 Install the frontend package from NPM with:
@@ -54,10 +60,13 @@ From here, you have access to include the SCSS files from the package so you can
 
 ```JavaScript
 // Import all the JavaScript
-import "node_modules/@nationalarchives/frontend/nationalarchives/all.mjs";
+import { initAll } from "@nationalarchives/frontend/nationalarchives/all.mjs";
+
+// Initialise all the components
+initAll();
 ```
 
-...or you can copy any of the compiled JavaScript files into your distribution:
+...or you can copy any of the compiled JavaScript files into your distribution (see [using the compiled files](#using-the-compiled-files) from above):
 
 - `node_modules/@nationalarchives/frontend/nationalarchives/all.js`
 - `node_modules/@nationalarchives/frontend/nationalarchives/all.js.map`
@@ -94,3 +103,5 @@ Add the JavaScript to the end of your page just before your closing `</body>` ta
   initAll();
 </script>
 ```
+
+For more guidance, read [using CDNs from the TNA Engineering Handbook](https://nationalarchives.github.io/engineering-handbook/third-party/cdn/).
